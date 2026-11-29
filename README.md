@@ -4,7 +4,7 @@ Platform operasi wilayah untuk Indonesia: peta sebagai antarmuka kerja.
 Setiap aset punya lokasi, setiap operasi punya wilayah, setiap pergerakan
 punya rute. Go + Gin + PostgreSQL/PostGIS di backend, React + Vite +
 TypeScript + Leaflet di frontend.
-
+ 
 - **Entitas** — titik aset (destinasi, monumen, kuliner, …) dengan CRUD penuh.
 - **Wilayah administratif** — batas resmi provinsi/kabupaten/kecamatan (L0–L3).
 - **Zona operasional** — polygon buatan sendiri, atau dibuat langsung dari
